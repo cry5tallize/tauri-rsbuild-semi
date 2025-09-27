@@ -1,0 +1,7 @@
+@layer theme, base, semi, components, utilities;
+
+@import "tailwindcss/theme.css" layer(theme);
+@import "@douyinfe/semi-ui/dist/css/semi.css" layer(semi);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@config "../../tailwind.config.js"
